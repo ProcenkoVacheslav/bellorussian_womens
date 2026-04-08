@@ -84,7 +84,7 @@ header {
     width: 0;
     height: 2px;
     position: absolute;
-    background-color: rgb(138, 138, 243);
+    background: linear-gradient(90deg, rgb(61, 61, 237) 0%, rgb(175, 175, 234) 100%);
     transition: all 0.2s ease-in-out;
 }
 

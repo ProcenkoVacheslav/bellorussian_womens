@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Презентация - Выдающиеся женщины Беларуси</title>
+
+    <link rel="stylesheet" href="styles/desktop/base_style.css" media="screen and (min-width: 767px)">
+    <link rel="stylesheet" href="styles/desktop/presentation_style.css" media="screen and (min-width: 767px)">
+    <link rel="stylesheet" href="styles/mobile/base_style.css" media="screen and (max-width: 767px)">
+    <link rel="stylesheet" href="styles/mobile/presentation_style.css" media="screen and (max-width: 767px)">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+</head>
+<body>
+    
+    <main>
+        <div class="start-menu presentation-block">
+            <button id="start-auto-button">Начать в автоматическом режиме</button>
+            <button id="start-hand-button">Начать в ручном режиме</button>
+        </div>
+        <div class="restart-menu hide-menu presentation-block">
+            <button id="restart-auto-button">Перезапустить в автоматическом режиме</button>
+            <button id="restart-hand-button">Перезапустить в ручном режиме</button>
+        </div>
+        <div class="card-holder">
+        </div>
+    </main>
+
+    <footer>
+        <div class="to-main-block">
+            <a class="with-hint" hint="На главную" href="index.html"><i class="ri-arrow-left-line"></i></a>
+        </div>
+        <button hint="Предыдущий" class="next-prev-button prev-button with-hint">
+            <i class="ri-arrow-drop-left-line"></i>
+        </button>
+        <button hint="Старт/стоп" class="start-stop-button pause-class with-hint">
+            <i class="ri-play-large-fill"></i>
+        </button>
+        <button hint="Слудующий" class="next-prev-button next-button with-hint">
+            <i class="ri-arrow-drop-right-line"></i>
+        </button>
+    </footer>
+
+    <script src="js/information/names_list.js"></script>
+    <script src="js/presentation_control.js"></script>
+</body>
+</html>
