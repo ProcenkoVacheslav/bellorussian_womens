@@ -1,0 +1,87 @@
+body {
+    height: 100vw;
+    position: 100vw;
+    overflow: hidden;
+}
+
+footer {
+    position: fixed;
+    top: 80vh;
+    height: 20vh;
+    width: 100%;
+    background-color: rgba(67, 60, 60, 0.7);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 2rem;
+}
+
+.start-stop-button {
+    background-color: red;
+    height: 12vw;
+    width: 12vw;
+    border-radius: 50%;
+    border: 2px solid white;
+    font-size: 8vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 900;
+    transition: transform 0.3s ease-in-out;
+}
+
+.pause-class {
+    padding-left: 0.6vw;
+}
+
+.next-prev-button {
+    background-color: rgb(255, 98, 0);
+    height: 8vw;
+    width: 8vw;
+    border-radius: 50%;
+    border: 2px solid white;
+    font-size: 6vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 0.2s ease-in-out;
+}
+
+.prev-button {
+    padding-right: 0.1vw;
+}
+
+.next-button {
+    padding-left: 0.1vw;
+}
+
+.to-main-block {
+    position: fixed;
+    left: 0;
+}
+
+.to-main-block a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    width: 8vw;
+    height: 8vw;
+    border-radius: 50%;
+    border: 2px solid red;
+    color: red;
+    font-size: 3vw;
+    margin-left: 2rem;
+}
+
+.error-text {
+    text-align: center;
+    font-size: 5vw;
+    width: 80%;
+    margin: 8rem 10%;
+    color: rgb(224, 29, 68);
+    font-weight: 600;
+}

@@ -184,3 +184,12 @@ main {
     font-size: 1.5vw;
     color: rgb(82, 117, 10);
 }
+
+.error-text {
+    text-align: center;
+    font-size: 5vw;
+    width: 80%;
+    margin: 8rem 10%;
+    color: rgb(224, 29, 68);
+    font-weight: 600;
+}
