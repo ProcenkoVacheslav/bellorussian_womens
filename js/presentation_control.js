@@ -19,7 +19,7 @@ var auto_play = false;
 var block_controll = true;
 
 var current_slide = 0;
-var delay = 15000; // 4000 is min
+var delay = 5000; // 4000 is min
 
 var can_restart = false;
 var restart_game = false;
@@ -184,6 +184,7 @@ prev_button.addEventListener('click', () => {
 })
 
 start_auto_button.addEventListener('click', () => {
+    console.log('asdf');
     if (block_controll) {
         start_anim(true);
     }
