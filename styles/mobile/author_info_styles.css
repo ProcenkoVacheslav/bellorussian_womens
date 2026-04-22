@@ -1,6 +1,6 @@
 header {
     width: 90%;
-    margin: 1rem calc(5% - 1rem);
+    margin: 1rem 5%;
     height: 10vh;
     padding: 1rem;
     background: linear-gradient(150deg, rgb(230, 213, 144) 0%, rgb(241, 231, 194) 100%);
@@ -34,6 +34,9 @@ main {
 
 .card {
     width: 90%;
+    padding: 2rem;
+    border-radius: 20px;
+    background-color: white;
 }
 
 h1 {

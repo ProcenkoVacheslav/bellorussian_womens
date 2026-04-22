@@ -1,13 +1,11 @@
 const main = document.querySelector('main');
 
-var parser = new UAParser();
-var result = parser.getResult();
+const isMobile = /Android|webOS|iPhone|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
 
 function checkMobile() {
-    if (result.device.type === 'mobile') {
+    if (isMobile) {
         return true;
-    }
-    else {
+    } else {
         return false;
     }
 }

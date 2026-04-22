@@ -31,100 +31,75 @@ header {
 
 main {
     padding: 2rem 5rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+main div {
+    background-color: white;
+    border-radius: 20px;
+    padding: 1rem;
+    font-size: 1.8vw;
 }
 
 .championship {
-    font-size: 1.6vw;
-    font-weight: 500;
-    color: rgb(255, 61, 61);
-    text-align: left;
-    width: 70%;
-    font-weight: 600;
-}
-
-.author {
-    font-size: 1.6vw;
-    text-align: right;
-    font-weight: 500;
-    width: 70%;
-    margin-left: 30%;
-    margin-top: 2rem;
-    color: rgb(35, 222, 60);
-    font-weight: 600;
-}
-
-.git-link {
-    font-size: 1.6vw;
-    text-align: left;
-    font-weight: 500;
-    width: 70%;
-    margin-top: 1rem;
-    color: rgb(35, 222, 60);
-    font-weight: 600;
-}
-
-.author a, .git-link a {
-    color: green;
-}
-
-.author a:hover, .git-link a:hover {
-    color: rgb(35, 222, 60);
+    color: rgb(229, 82, 82);
 }
 
 .participants {
+    color: rgb(2, 172, 24);
+}
+
+.participants a {
+    color: rgb(0, 85, 11);
+    position: relative;
+}
+
+.participants a::after {
+    position: absolute;
+    content: "";
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, rgb(2, 172, 24) 0%, rgb(0, 85, 11) 100%);
+    transition: all 0.3s ease-in-out;
+}
+
+.participants a:hover::after {
     width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin-top: 1rem;
 }
 
-.ul-block {
-    font-size: 2.3vw;
-    width: 40%;
+.fitches {
+    color: rgb(236, 116, 4);
 }
 
-.ul-block p {
-    color: rgb(202, 43, 96);
+.links {
+    color: rgb(220, 23, 250);
+}
+
+.links a {
+    color: rgb(146, 12, 167);
+    position: relative;
+}
+
+.links a::after {
+    position: absolute;
+    content: "";
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, rgb(220, 23, 250) 0%, rgb(146, 12, 167) 100%);
+    transition: all 0.3s ease-in-out;
+}
+
+.links a:hover::after {
+    width: 100%;
 }
 
 h1 {
-    color: rgb(100, 104, 233);
-}
-
-.me-link {
-    position: relative;
-    color: rgb(12, 154, 255);
-    font-weight: 600;
-}
-
-li {
-    color: rgb(10, 126, 209);
-    font-weight: 600;
-}
-
-.me-link::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0;
-    height: 3px;
-    background: linear-gradient(90deg, rgb(31, 137, 251) 0%, rgb(102, 172, 248) 100%);
-    transition: all 0.2s ease-in-out;
-}
-
-.me-link:hover::after {
-    width: 100%;
-}
-
-.me-link:hover {
-    color: rgb(10, 126, 209);
-}
-
-.adaptation {
-    font-size: 1.6vw;
-    margin-top: 2rem;
-    color: rgb(255, 61, 61);
+    color: rgb(42, 120, 238);
 }
